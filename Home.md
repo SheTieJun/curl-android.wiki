@@ -5,6 +5,14 @@
 - github Action
 - makefile 
 
+## 相关文档
+openssl
+- 编译文档：[https://github.com/openssl/openssl/blob/master/INSTALL.md](https://github.com/openssl/openssl/blob/master/INSTALL.md)
+- Android：[https://github.com/openssl/openssl/blob/master/NOTES-ANDROID.md](https://github.com/openssl/openssl/blob/master/NOTES-ANDROID.md)
+
+CUrl
+- 编译文档 ： [https://curl.se/docs/install.html](https://curl.se/docs/install.html)
+
  
 ## 创建项目
 ### 1.  添加子项目
